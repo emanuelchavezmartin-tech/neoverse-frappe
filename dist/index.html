@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#003e2b">
+<title>Neoverse Frappé · Neoverse Labs</title>
+<meta name="description" content="Explora los seis sabores de Neoverse Frappé y crea tu propia mezcla en esta demostración interactiva de Neoverse Labs.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" as="font" href="assets/title.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/glass0.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="motion.css">
+<script defer src="menu.js"></script><script defer src="motion.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<canvas id="opening" aria-hidden="true"></canvas>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="bag" viewBox="0 0 24 24"><path d="M5 7h14l1.5 12q0 2-2 2h-13q-2 0-2-2zM8.5 9V6a3.5 3.5 0 0 1 7 0v3"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0C13.8 9.2 14.8 10.2 24 12 14.8 13.8 13.8 14.8 12 24 10.2 14.8 9.2 13.8 0 12 9.2 10.2 10.2 9.2 12 0Z"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><path d="M3 6h4m4 0h10M3 12h11m4 0h3M3 18h5m4 0h9"/><circle cx="9" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
+<header>
+<a class="brand" href="#sabores" aria-label="Neoverse Frappé, inicio"><img src="assets/mark.svg" alt=""><span>NEOVERSE<small>FRAPPÉ</small></span></a>
+<nav id="links"><a href="#sabores">Sabores</a><a href="#carta">La carta</a><a href="#ingredientes">Ingredientes</a><a href="#labs">Neoverse Labs</a></nav>
+<div class="actions">
+<button class="round" id="basket" aria-label="Ver mi selección"><svg><use href="#bag"/></svg><span id="count" hidden></span></button>
+<button class="pill" id="order">Mi mezcla</button>
+<button class="round" id="burger" aria-label="Menú" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div>
+</header>
+<main>
+<section class="hero" id="sabores" aria-label="Sabores de frappé">
+<div id="world" aria-hidden="true"><canvas id="show"></canvas></div>
+<div class="hero-inner">
+<div class="story" aria-live="polite"></div>
+<div class="stage" aria-label="Arrastra el vaso para cambiar de sabor">
+<div id="scene" role="img"></div>
+</div>
+<div id="picker"><div class="track">
+<button id="prev" class="round" aria-label="Sabor anterior"><svg><use href="#chev"/></svg></button>
+<div id="flavors"></div>
+<button id="next" class="round" aria-label="Siguiente sabor"><svg><use href="#chev"/></svg></button>
+</div><div class="hint"><button id="demo" type="button" aria-label="Pausar recorrido" hidden></button><span>Arrastra el vaso para cambiar de sabor</span></div></div>
+<div id="custom" class="panel">
+<h2>A tu gusto <svg><use href="#sliders"/></svg></h2>
+<div id="choices"></div>
+<div class="buy"><div id="qty" class="stepper"></div><button id="add" class="pill"></button></div>
+</div>
+</div>
+</section>
+<section id="carta" class="section">
+<div class="section-head"><h2>La carta<br>de Neoverse.</h2><div id="filters" aria-label="Filtrar bebidas"></div></div>
+<div class="grid" id="list"></div>
+</section>
+<section id="ingredientes" class="section dark">
+<h2>Lo que ves<br>es lo que lleva.</h2>
+<div class="grid" id="ingredients"></div>
+</section>
+<section class="lineup" aria-label="Elige tu frappé"></section>
+<section id="labs" class="section dark">
+<div><div class="label"><svg><use href="#star"/></svg> NEOVERSE LABS</div>
+<h2>Seis sabores<br>en órbita.</h2>
+<p>¿Poco hielo, leche de avena y doble crema? En Neoverse Frappé tú decides la mezcla. Elige un sabor, combina los extras y compara tus creaciones en la bolsa.</p>
+<a class="pill" href="#sabores">Crear mi mezcla</a></div>
+<video muted playsinline controls loop preload="none" poster="assets/portada.jpg" aria-label="Video sin sonido de los seis frappés de Neoverse Labs" src="assets/neoverse.mp4"></video>
+</section>
+</main>
+<footer class="dark">
+<div class="footcols"><div><h2>¿Otro antojo?</h2><a href="#carta">Explora los seis sabores</a></div>
+<div><b>Explora</b><a href="#sabores">Sabores</a><a href="#carta">La carta</a><a href="#ingredientes">Ingredientes</a></div>
+<div><b>Neoverse Labs</b><a href="#labs">El laboratorio</a><button id="view-cart">Mi selección</button><a href="assets/neoverse.mp4" download="Neoverse-Frappé.mp4">Descargar video</a></div></div>
+<div class="giant" aria-hidden="true">NEOVERSE<img src="assets/fruit6.webp" alt=""><img src="assets/fruit6.webp" alt=""></div>
+<div class="credits">
+  <p>Sitio creado por <strong>Neoverse Labs</strong></p>
+  <a href="#sabores">Volver al inicio</a>
+</div>
+</footer>
+<dialog id="cart" aria-labelledby="carttitle">
+<div class="drawer-head"><h2 id="carttitle">Tu selección</h2><button id="dismiss" class="round" aria-label="Cerrar"><svg><use href="#close"/></svg></button></div>
+<div id="lines"></div><div id="checkout"></div>
+</dialog>
+</body></html>

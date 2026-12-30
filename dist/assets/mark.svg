@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -6 130 125">
+  <title>Neoverse Frappé</title>
+  <g transform="rotate(-8 60 60)" stroke="#141023" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="#fff">
+    <path d="M34 66C9 68-9 81 11 90C33 100 108 84 114 65C117 55 105 52 88 54" fill="none" stroke-width="12"/>
+    <path d="M34 66C9 68-9 81 11 90C33 100 108 84 114 65C117 55 105 52 88 54" fill="none" stroke="#fff" stroke-width="4.5"/>
+    <path d="M59 28L76 9Q78 6 82 6H97Q101 6 101 10V13Q101 17 97 17H85L69 36Z"/>
+    <path d="M29 44C29 9 89 7 91 44Z"/>
+    <path d="M43 33Q47 28 54 28" fill="none" stroke-width="4"/>
+    <path d="M27 46L35 102Q36 110 44 110H76Q84 110 85 102L93 46Z"/>
+    <path d="M26 40H94C102 40 102 50 94 50H26C18 50 18 40 26 40Z"/>
+    <g stroke="none" fill="#141023">
+      <path d="M41 64C43 50 57 51 56 64C55 80 39 80 41 64ZM63 64C65 50 79 51 78 64C77 80 61 80 63 64Z"/>
+      <path fill="#fff" d="M50 58Q55 59 53 64L48 62ZM72 58Q77 59 75 64L70 62Z"/>
+      <path d="M52 76Q60 79 68 75C67 85 54 85 52 76Z"/>
+    </g>
+    <path d="M11 90C33 100 108 84 114 65" fill="none" stroke-width="12"/>
+    <path d="M9 89C29 101 108 84 114 65" fill="none" stroke="#fff" stroke-width="4.5"/>
+    <path d="M102 80Q103 92 115 94Q103 96 102 108Q100 96 89 94Q100 92 102 80Z" stroke-width="4"/>
+    <path d="M18 8Q19 18 28 19Q19 21 18 30Q16 21 7 19Q16 18 18 8Z" stroke-width="4"/>
+  </g>
+</svg>
